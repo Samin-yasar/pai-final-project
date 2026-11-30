@@ -13,3 +13,5 @@
 - AI assistant using Copilot SDK in VS Code: Shortened and resized the top label pill, inset the right dashboard panel from the safe-area border, moved the footer line above the bottom safe-area edge, and regenerated the PNG.
 - Student: Selected the submission title “Dengue in Bangladesh: Trends and a Poisson Model” and noted that the old “Dengue, in context” branding did not match it.
 - AI assistant using Copilot SDK in VS Code: Replaced the old working title with the student's chosen title across the site, page metadata, README, and thumbnail; added Stanford PAI 2026 final-project context to the thumbnail.
+- Student: Asked for a smoother, more user-friendly page with less text at the top and clearer organization throughout.
+- AI assistant: Reorganized the page into a compact introduction, historical summary cards, and three clearly numbered sections for trends, the model, and the 2025 test. Added responsive styling, keyboard focus states, subtle hover feedback, and reduced-motion support without changing the dataset or model.
